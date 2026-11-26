@@ -1,6 +1,6 @@
 cask "clippy" do
-  version "1.7.14"
-  sha256 "074aad147e38b9c50bb57aff3152efb5b579eeb545cba9ef6f6c39c90e55f0a3"
+  version "1.7.15"
+  sha256 "8c5befaa1d4d42c09af28ba149bbf95c006242341289b4e200fa8bc16265db39"
 
   url "https://github.com/0-don/clippy/releases/download/v#{version}/clippy_#{version}_universal.dmg"
   name "Clippy"
